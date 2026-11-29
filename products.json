@@ -779,5 +779,16 @@
         "image": "images/magnets.jpeg",
         "affiliateLink": "https://affiliate.meesho.com/collection/MTcwMjY0ODU6Ojo6Ojpub3JtYWw=",
         "store": "Meesho"
+     },
+    {
+        "id": 73,
+        "name": "Edu Phone",
+        "category": "Useful",
+        "price": "₹240",
+        "rating": 3.7,
+        "added": "2026-11-29",
+        "image": "images/phone.jpeg",
+        "affiliateLink": "https://affiliate.meesho.com/collection/MTcwOTcwNjA6Ojo6Ojpub3JtYWw=",
+        "store": "Meesho"
      }
      ]
