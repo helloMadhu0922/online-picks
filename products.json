@@ -781,7 +781,7 @@
         "store": "Meesho"
      },
     {
-        "id": 74,
+        "id": 73,
         "name": "Black Dress",
         "category": "Fashion",
         "price": "₹443",
@@ -789,6 +789,17 @@
         "added": "2026-12-30",
         "image": "images/PartyWearDress.jpeg",
         "affiliateLink": "https://www.meesho.com/af_invite/483243069:youtube_long_form:19758550?p_id=1142561022&ext_id=iw91q6&utm_source=youtube_long_form",
+        "store": "Meesho"
+     },
+     {
+        "id": 74,
+        "name": "Pink Lehanga",
+        "category": "Fashion",
+        "price": "₹907",
+        "rating": 3.9,
+        "added": "2026-12-31",
+        "image": "images/PinkLehanga.jpeg",
+        "affiliateLink": "https://affiliate.meesho.com/collection/MTk4Nzk3Nzg6Ojo6Ojpub3JtYWw=",
         "store": "Meesho"
      }
      ]
